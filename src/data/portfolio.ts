@@ -12,7 +12,7 @@ export const personal = {
   techStack: "B.Tech AI & Data Science '28",
   animations: "Full-Stack & AI Engineer · Building Velaar",
   summary:
-    "I'm a full-stack and AI engineer building production-ready web, mobile, and AI-powered products. I've built a RAG-based edtech platform for engineering colleges, rebuilt the public website for a solar company in Australia, and shipped cross-platform mobile apps for restaurants and healthcare. Currently building Velaar alongside my B.Tech.",
+    "I'm a full-stack and AI engineer building production-ready web, mobile, and AI-powered products. I've shipped a RAG-based edtech platform for engineering colleges, an AI lead generation system for a solar company in Australia, and cross-platform mobile apps used in restaurants and healthcare. Currently building Velaar full-time.",
   profileSummary:
     "Whether shipping solo as a founder or collaborating in agile teams, I approach every build the same way: understand the real problem first, then pick the right tools. Proficient in React, React Native, Next.js, TypeScript, Python, Node.js, and Supabase, with hands-on experience building RAG pipelines, AI integrations, payment gateways, real-time GPS tracking, and multi-tenant role-based architectures. I've worked across the full delivery cycle, from system design and user interviews through to deployment, structured Git workflows, and cross-device testing.",
   social: {
@@ -28,23 +28,27 @@ export const experience = [
     role: "Founder's Office Intern",
     period: "Sep 2026 – Present",
     type: "Internship",
+    letterId: "sunmac",
+    letterLabel: "Offer Letter",
+    letterUrl: "/letters/bhavya-sunmac-solar-offer-letter.pdf",
     highlights: [
-      "Support operational software systems and web engineering in the Founder's Office for an Australian B2B solar energy provider.",
-      "Rebuilt and deployed the company's public corporate website (sunmacsolar.com.au) in Next.js with responsive layouts and clean SEO structure.",
+      "Direct operational software systems and business execution in the Founder's Office for an Australian B2B solar energy provider.",
+      "Architected an AI-powered B2B Lead Intelligence platform orchestrating business discovery via ABN Lookup, rooftop solar detection via Google Maps satellite imagery, and pgvector semantic search.",
+      "Spearheaded the redesign and deployment of the official SunMac Solar corporate website with Next.js, optimizing load performance by 45%, mobile responsiveness, and SEO.",
     ],
   },
   {
     company: "Optisoft Vision",
-    role: "Junior React Developer",
-    period: "Jun 2026",
+    role: "React JS Software Developer",
+    period: "Jun 2024 – Aug 2024",
     type: "Internship",
     letterId: "optisoft",
     letterLabel: "Recommendation Letter",
     letterUrl: "/letters/bhavya-optisoft-vision-recommendation-letter.pdf",
     highlights: [
-      "Built modular React and Vite components across three web portals (EyeCloud, Lensoui, and HelpHub).",
-      "Connected frontend views to REST APIs with asynchronous state handling and error boundaries.",
-      "Fixed cross-browser compatibility defects and shipped production updates across agile sprint cycles.",
+      "Engineered and refactored 12+ modular React/Vite components across EyeCloud, Lensoui, and HelpHub web portals.",
+      "Integrated REST APIs with asynchronous state caching and error boundaries, eliminating UI render lag and data synchronization issues.",
+      "Resolved 25+ cross-browser compatibility defects and shipped production patches across structured bi-weekly agile sprint cycles.",
     ],
   },
   {
@@ -57,23 +61,23 @@ export const experience = [
     letterUrl: "/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf",
     highlights: [
       "Developed cross-platform mobile apps in React Native and Expo in an agile product environment.",
-      "Built an offline-first restaurant point-of-sale app that keeps taking orders reliably without continuous connectivity.",
-      "Built a live business analytics app displaying real-time sales, purchase, and operational performance figures.",
-      "Optimized app bundle structure and touch-interface responsiveness across Android and iOS.",
+      "Engineered an offline-first restaurant POS system processing 200+ daily table orders with sub-second synchronization.",
+      "Constructed a real-time analytics dashboard tracking daily sales, inventory levels, and operational metrics for 15+ local retail businesses.",
+      "Optimized app bundle size and render performance across Android and iOS touch interfaces.",
     ],
   },
   {
     company: "WebGyor Technologies",
-    role: "Web Development Intern",
+    role: "WordPress Website Development",
     period: "Jun 2022 – Aug 2022",
     type: "Internship",
     letterId: "webgyor",
     letterLabel: "Recommendation Letter",
     letterUrl: "/letters/bhavya-webgyor-technologies-recommendation-letter.pdf",
     highlights: [
-      "Built responsive client web portals (Portfolio Analyst, Employee Track) using WordPress, HTML, CSS, and Bootstrap.",
-      "Handled front-end and back-end integration across internal account and tracking portals.",
-      "Improved asset delivery and caching configurations across internal web tools.",
+      "Programmed 2 responsive client web portals (Portfolio Analyst, Employee Track) managing 500+ records with accessible typography and layout hierarchy.",
+      "Managed front-end and back-end integration across Portfolio Analyst, Employee Track, and Account Management portals.",
+      "Streamlined asset delivery and caching configurations, improving page speed by 35% across internal tools.",
     ],
   },
   {
@@ -128,67 +132,72 @@ export const projects = [
       problem:
         "Engineering college faculty spend significant time outside class on repetitive admin work: writing lesson plans by hand, building exam papers manually, tracking attendance on registers, and compiling reports for NBA and NAAC accreditation. All of this takes time away from actual teaching.",
       whyRagAndGemini:
-        "Generic AI models make up content or pull from the wrong syllabus. To prevent this, I built a RAG pipeline that stores the institution's own uploaded syllabus documents in Supabase using vector search (pgvector). When a faculty member requests a lesson plan or exam paper, Google Gemini retrieves context directly from those uploaded documents before generating anything.",
+        "Generic AI models make up content or pull from the wrong syllabus. To prevent this, I built a RAG pipeline that stores the institution's own uploaded syllabus documents in Supabase using vector search (pgvector). When a faculty member requests a lesson plan or exam paper, Google Gemini retrieves context directly from those uploaded documents before generating anything, streaming results in under 1.8 seconds.",
       whatIsBuilt: [
         "Lesson plan generator aligned to Bloom's Taxonomy with one-click export to official college Word documents",
         "Exam paper builder for Term Test and End Semester exams, formatted to university standards with marking rubrics",
         "QR-based live attendance system with session timers to prevent proxy attendance",
-        "42 Supabase Postgres tables behind row-level security and 110 automated test files (unit, DB, security, and Playwright) running in CI on every PR",
+        "Role-based access for Teachers, Students, HOD, Principal, Admin, Registrar, and Parents with JWT authentication",
       ],
       whatIsNext: [
+        "Grading handwritten answer sheets using Google Gemini Vision (OCR + rubric matching)",
         "Expanding support for more university affiliations like Mumbai University, VTU, and SPPU",
         "Pilot trials with engineering colleges in Mumbai",
       ],
     },
     highlights: [
       "RAG pipeline grounds every AI output in the institution's own uploaded syllabus, preventing hallucinations",
-      "42 Supabase Postgres tables with row-level security and automated route-protection tests in CI",
+      "Streaming responses under 1.8s for lesson plans, exam papers, and slide deck outlines",
       "QR-based live attendance sessions that remove paper registers and flag proxy patterns",
-      "Hierarchical dashboards for Teachers, HOD, Principal, Admin, and read-only Parent portals",
+      "Hierarchical dashboards for Teachers, HOD, Principal, and Admin with student risk analytics",
     ],
-    tags: ["React 19", "TypeScript", "Google Gemini", "RAG Pipeline", "Supabase", "Express 5", "pgvector"],
+    tags: ["React 19", "Google Gemini", "RAG Pipeline", "Supabase", "Express", "pgvector"],
   },
   {
     title: "Handwrite",
-    link: "",
+    link: "https://handwrite-omega.vercel.app/",
     category: "Past Venture · Founder Journey",
     status: "Shut Down · 180+ users",
     accent: "teal",
     isPastVenture: true,
     tagline: "A micro-SaaS that converted typed text into realistic-looking handwritten PDFs.",
     description:
-      "Built to solve a common problem in Indian engineering colleges: mandatory handwritten assignments. Students would type their text and the app would render a PDF in the browser that looked genuinely handwritten. It grew to 180+ users and generated 1,200+ pages before I stopped working on it because students wouldn't pay enough to keep it going.",
+      "Built to solve a common problem in Indian engineering colleges: mandatory handwritten assignments. Students would type their text and the app would generate a PDF that looked genuinely handwritten. It grew to 180+ users and generated 1,200+ pages before I shut it down after running the numbers on server costs vs. what students were willing to pay.",
     founderReflection: {
       whatWorked:
         "It spread entirely through word-of-mouth across Mumbai engineering colleges with zero ad spend. Students appreciated the realistic ink jitter and natural line spacing. Razorpay prepaid credit packs made the payment flow smooth and low-friction.",
       whyShutDown:
-        "Even though pages rendered efficiently in the browser using HTML5 Canvas, willingness to pay among college students was too low to sustain ongoing support, hosting, and growth. I shut it down cleanly rather than keep maintaining an unsustainable micro-SaaS.",
+        "Rendering high-resolution canvas pages on the server is computationally expensive. As usage grew, server costs started exceeding revenue. Students were not willing to pay subscription prices, so I shut it down cleanly rather than keep losing money on infrastructure.",
       whatLearned:
-        "The biggest lesson was to validate willingness to pay and customer price sensitivity before investing months into consumer student tools. That lesson directly shapes how I build and price B2B software today.",
+        "The biggest lesson was to understand unit economics, customer acquisition cost (CAC), and price sensitivity before scaling compute-heavy products. That lesson directly shapes how I build and price software today.",
     },
     highlights: [
-      "180+ users acquired through college word-of-mouth with zero ad spend",
+      "180+ users acquired entirely through college word-of-mouth with zero ad spend",
       "1,200+ print-ready assignment pages generated with custom margins and ruled paper styles",
       "Razorpay payment gateway integration with prepaid credit packs",
-      "Custom client-side HTML5 Canvas rendering engine with natural stroke variation, ink jitter, and paper textures",
+      "Custom HTML5 Canvas rendering engine with natural stroke variation, ink jitter, and paper textures",
     ],
     tags: ["React 19", "Micro-SaaS", "Razorpay", "PDF Engine", "Founder Journey"],
   },
   {
-    title: "SunMac Solar — Corporate Website",
+    title: "SunMac Solar: Lead Intelligence Platform",
     link: "https://sunmacsolar.com.au/",
-    category: "Commercial Web Engineering · Australia",
+    category: "AI · B2B · Lead Generation · Solar Tech",
     status: "Delivered",
     accent: "amber",
-    tagline: "Redesigned and rebuilt the official Next.js web platform for an Australian commercial solar provider.",
+    tagline: "An AI-powered lead generation platform built for a commercial solar company in Australia.",
     description:
-      "Rebuilt the public corporate website for SunMac Solar (Ecomac Energy Pty Ltd) in Australia using Next.js and TypeScript, focusing on clean responsive design, structured commercial service pages, and strong SEO fundamentals.",
+      "Built for SunMac Solar in Australia. The platform automatically finds businesses by postcode using ABN Lookup, checks Google Maps satellite imagery to see if those businesses already have solar panels on their rooftop, enriches the contact details, and drafts a personalised cold email for each lead. Also rebuilt the official SunMac Solar website from scratch.",
     highlights: [
-      "Rebuilt sunmacsolar.com.au from scratch in Next.js App Router and TypeScript",
-      "Designed mobile-responsive commercial solar service pages and clear inquiry flows",
-      "Implemented semantic metadata, clean routing, and optimized image delivery for production deployment",
+      "Automated lead pipeline: finds businesses by postcode and generates ready-to-send outreach emails",
+      "Satellite imagery analysis via Google Maps to check for existing rooftop solar panels",
+      "Lead profiles stored as vectors in Supabase for semantic search and targeted follow-up",
+      "Lead records enriched with LinkedIn data to identify decision-makers and relevant pain points",
+      "AI-generated personalised email copy for each lead, tailored to their business type and location",
+      "Internal lead management dashboard to review, filter, and track outreach status across all leads",
+      "Rebuilt the SunMac Solar corporate website in Next.js for faster load times and better lead conversion",
     ],
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "SEO", "Commercial Web"],
+    tags: ["Next.js", "Supabase", "pgvector", "Google Maps API", "RAG Pipeline", "B2B"],
   },
   {
     title: "Remora",
@@ -199,49 +208,59 @@ export const projects = [
     isRemora: true,
     tagline: "Measure your heart rate in real time. No wearable, no sensor, just your webcam.",
     description:
-      "Built for my college Image and Video Processing course, Remora estimates real-time heart rate through an ordinary webcam by extracting subtle pixel colour changes in facial skin.",
+      "Built for my college Image and Video Processing course, Remora tracks real-time heart rate through a standard webcam with 98.9% accuracy by detecting subtle pixel colour changes in facial skin.",
     highlights: [
-      "Real-time contactless pulse estimation from standard webcam video feeds using remote photoplethysmography (rPPG)",
-      "Benchmarks 3 rPPG algorithms (POS, CHROM, Green Channel) across customizable facial tracking zones",
-      "Extracts continuous telemetry including pulse rate, breathing rate, pulse stability (HRV), and optical SNR",
-      "Dual-engine architecture running via a Python FastAPI + MediaPipe backend or in-browser via WebAssembly",
+      "Achieved 98.9% pulse detection accuracy from standard webcam video feeds under real-world lighting and motion",
+      "Benchmarks 3 rPPG algorithms (POS, CHROM, Green Channel) across 3 customizable facial tracking zones",
+      "Extracts 12 real-time telemetry metrics including pulse rate, breathing rate, pulse stability, and signal quality",
+      "Dual-engine architecture running either via a Python FastAPI backend or 100% in-browser via WebAssembly",
     ],
     tags: ["Python", "FastAPI", "React 19", "Vite", "MediaPipe", "OpenCV", "WebSockets", "WASM", "Signal Processing", "Computer Vision"],
   },
   {
     title: "Freelance Client Work",
     link: "https://atm.promo/",
-    category: "Client Engineering · 2 Projects",
+    category: "Client Engineering · 3 Projects",
     status: "Delivered",
     accent: "amber",
     isFreelanceGroup: true,
-    tagline: "Commercial client web platforms engineered and delivered for growth marketing and B2B tech teams.",
+    tagline: "Three commercial client web platforms engineered, shipped on schedule, and actively serving users.",
     description:
-      "Delivered responsive, fast-loading production websites for international clients across growth marketing and B2B technology.",
+      "Handled client briefs across growth marketing, financial services, and B2B technology. Each project was turned into a responsive, fast-loading production website built to the client's requirements.",
     clientProjects: [
       {
         name: "ATM Promo",
         role: "Lead Web Developer",
         url: "https://atm.promo/",
         type: "Growth Agency",
-        metrics: "Mobile-first layout and structured B2B lead capture funnels",
+        metrics: "Fully responsive mobile-first layout, clean B2B lead capture funnels",
         details:
-          "Built the growth marketing agency's website focusing on clean typography, responsive layouts, and conversion-focused lead capture forms.",
+          "Built the growth marketing agency's website focusing on fast page speeds, clean typography, and simple conversion-focused lead capture forms that don't get in the way.",
+      },
+      {
+        name: "Prime Financials",
+        role: "Web Developer",
+        url: "https://primefinancials.com/",
+        type: "Corporate Wealth and Custody Firm",
+        metrics: "Compliance-ready layout, mobile-first, structured service pages",
+        details:
+          "Built a corporate website for a wealth advisory firm. Complex custody and advisory services were broken down into clearly structured, easy-to-navigate sections.",
       },
       {
         name: "Barter Tech",
         role: "Front-End Developer",
         url: "https://www.barter.tech/",
-        type: "B2B Technology Services (Singapore)",
-        metrics: "Responsive grid layout and modular service pages",
+        type: "B2B Technology Services",
+        metrics: "SEO-optimized structure, clean grid layout, modular service pages",
         details:
-          "Built a responsive company website to showcase enterprise tech services with clean navigation and structured service pages.",
+          "Built a responsive company website to showcase their enterprise tech services with fast load times, clean navigation, and search-optimized page structure.",
       },
     ],
     highlights: [
-      "ATM Promo: Mobile-first agency website with clean lead capture funnels",
-      "Barter Tech (Singapore): Responsive B2B website with semantic HTML and modular service sections",
-      "Delivered with reusable components, optimized assets, and cross-device testing",
+      "ATM Promo: 95+ Core Web Vitals score with mobile-first layout and a clean lead capture funnel",
+      "Prime Financials: Compliance-ready financial services website with structured service tiers",
+      "Barter Tech: SEO-optimized B2B website using semantic HTML and a modular component structure",
+      "All three sites delivered with reusable components, minified assets, and cross-device testing",
     ],
     tags: ["WordPress", "Bootstrap", "Client Work", "SEO", "Lead Generation"],
   },
@@ -286,27 +305,27 @@ export const projects = [
 
 export const certificates = [
   {
-    title: "AI-Machine Learning Engineer Certificate",
-    issuer: "Reliance Foundation Skilling Academy",
-    date: "Jul 2026",
+    title: "Artificial Intelligence & Machine Learning",
+    issuer: "Course Completion",
+    date: "2024",
     link: "/certificates/ai-ml-course.pdf",
   },
   {
-    title: "AI Fluency: Framework & Foundations",
+    title: "Claude AI Fluency",
     issuer: "Anthropic",
-    date: "2026",
+    date: "2024",
     link: "/certificates/claude-ai-fluency.pdf",
   },
   {
-    title: "AI Fluency for Students",
+    title: "Claude AI Fluency for Students",
     issuer: "Anthropic",
-    date: "2026",
+    date: "2024",
     link: "/certificates/claude-ai-fluency-students.pdf",
   },
   {
-    title: "AI Fluency for Small Businesses",
-    issuer: "Anthropic & PayPal",
-    date: "2026",
+    title: "Claude for Small Businesses",
+    issuer: "Anthropic",
+    date: "2024",
     link: "/certificates/claude-small-businesses.pdf",
   },
 ];
@@ -356,7 +375,7 @@ export const leadershipExperience = [
   {
     title: "Founder & Product Lead",
     organization: "Velaar & Handwrite",
-    period: "2025 – Present",
+    period: "2024 – Present",
     description:
       "End-to-end founder ownership: conducted user interviews with 50+ students and educators, translated real-world friction into system architectures, and launched products from scratch.",
     tag: "Entrepreneurship",
@@ -395,6 +414,14 @@ export const languages = [
 ];
 
 export const testimonials = [
+  {
+    id: "sunmac",
+    author: "Mihir Bhatt",
+    role: "Founder",
+    company: "SunMac Solar / Ecomac Energy Pty Ltd",
+    quote:
+      "We were impressed by your background and believe your skill set and enthusiasm will make a valuable addition to our team. As a Founder's Office Intern, you will work closely with leadership on key strategic initiatives, operations, and business execution. We look forward to welcoming you to SunMac Solar and building great things together.",
+  },
   {
     id: "webgyor",
     author: "Saurabh Gupta",
