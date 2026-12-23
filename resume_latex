@@ -39,27 +39,27 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \section*{Professional Experience}
 \vspace{0.5pt}
 
-\textbf{SunMac Solar (Ecomac Energy Pty Ltd)} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-sunmac-solar-offer-letter.pdf}{\footnotesize\textnormal{[\underline{Offer Letter}]}} \hfill \textit{Founder's Office Intern \enspace$\mid$\enspace Sep 2026 -- Present}
+\textbf{SunMac Solar (Ecomac Energy Pty Ltd)} \hfill \textit{Founder's Office Intern \enspace$\mid$\enspace Sep 2026 -- Present}
 \begin{itemize}
-\item Architected an AI Lead Intelligence platform (ABN Lookup, Google Maps satellite rooftop detection, Supabase pgvector semantic search) to generate tailored outreach emails; redesigned the SunMac Solar site (\href{https://sunmacsolar.com.au/}{\underline{\textit{sunmacsolar.com.au}}}) in Next.js, improving load performance by 45\% and SEO.
+\item Rebuilt and deployed the company's public corporate website (\href{https://sunmacsolar.com.au/}{\underline{\textit{sunmacsolar.com.au}}}) in Next.js and TypeScript with responsive layouts and clean SEO structure.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Optisoft Vision} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-optisoft-vision-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{React JS Software Developer \enspace$\mid$\enspace Jun 2024 -- Aug 2024}
+\textbf{Optisoft Vision} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-optisoft-vision-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{Junior React Developer \enspace$\mid$\enspace Jun 2026}
 \begin{itemize}
-\item Engineered 12+ modular React/Vite components across EyeCloud, Lensoui, and HelpHub portals; integrated REST APIs with async state caching, and resolved 25+ cross-browser defects across agile sprint cycles.
+\item Built React and Vite components across three web portals (EyeCloud, Lensoui, and HelpHub), connected frontend views to REST APIs, and fixed cross-browser defects.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Developer Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
+\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Development Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
 \begin{itemize}
-\item Built cross-platform React Native apps: an offline-first restaurant POS processing 200+ daily orders and a real-time sales analytics dashboard for 15+ retail businesses.
+\item Built an offline-first restaurant POS app in React Native and Expo and a live business analytics app displaying real-time sales, purchase, and performance figures.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{WebGyor Technologies} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-webgyor-technologies-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{WordPress Developer \enspace$\mid$\enspace Jun 2022 -- Aug 2022}
+\textbf{WebGyor Technologies} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-webgyor-technologies-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{Web Development Intern \enspace$\mid$\enspace Jun 2022 -- Aug 2022}
 \begin{itemize}
-\item Programmed responsive client portals (Portfolio Analyst, Employee Track) managing 500+ records; reduced page load times by 35\% via caching optimizations.
+\item Built responsive client web portals (Portfolio Analyst, Employee Track) with WordPress, HTML, CSS, and Bootstrap.
 \end{itemize}
 
 \vspace{1pt}
@@ -71,33 +71,33 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \section*{Technical Projects}
 \vspace{0.5pt}
 
-\textbf{Velaar -- AI Educational Platform} \hfill \href{https://velaar.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Jan 2025 -- Present}
+\textbf{Velaar -- AI Educational Platform} \hfill \href{https://velaar.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{In Development}
 \begin{itemize}
-\item Implemented an AI teaching assistant using the Gemini API and Supabase pgvector RAG to generate syllabus-grounded lesson plans and assessments with streaming responses under 1.8s; QR attendance system validating 100+ students in under 30 seconds with role-based JWT auth.
+\item Full-stack college/school platform in React 19, TypeScript, Express 5, and Supabase Postgres (42 tables with row-level security, 110 automated test files including Playwright in CI) using Gemini + pgvector RAG for syllabus-grounded lesson plans and question papers.
 \end{itemize}
 
 \vspace{1pt}
 \textbf{Hasslefree Drive -- On-Demand Driver Booking App} \hfill \href{https://www.hasslefreedrive.com/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Aug 2024 -- Oct 2026}
 \begin{itemize}
-\item Dual-sided mobile app with live GPS tracking via Google Maps, dynamic tiered fare computation, and a REST API backend with JWT authentication and push notifications.
+\item Flutter app with live GPS tracking via Google Maps, automatic fares, push notifications, and a REST API backend with JWT authentication.
 \end{itemize}
 
 \vspace{1pt}
 \textbf{Remora -- Contact-Free Heart Rate Monitor} \hfill \href{https://remoraheart.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Jun 2026 -- Oct 2026}
 \begin{itemize}
-\item College IVP project extracting live heart rate from webcam video via facial skin pixel colour shifts; achieved 98.9\% pulse detection accuracy benchmarking 3 rPPG algorithms across 12 real-time telemetry metrics. Built with React 19, FastAPI, and MediaPipe.
+\item College IVP project estimating live heart rate from ordinary webcam video via facial skin pixel colour shifts using React 19, Python, FastAPI, and MediaPipe.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Handwrite -- Handwritten PDF Generator} \hfill \href{https://handwrite-omega.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Nov 2025 -- Sep 2026}
+\textbf{Handwrite -- Handwritten PDF Generator} \hfill \textit{Nov 2025 -- Sep 2026}
 \begin{itemize}
-\item Founded a micro-SaaS serving \textbf{180+ organic users} converting typed text into realistic handwritten PDFs (1,200+ pages rendered, Razorpay credit packs); shut down after evaluating server compute costs vs.\ student pricing tolerance.
+\item Founded a micro-SaaS serving \textbf{180+ users} converting typed text into handwriting-style PDFs in the browser (1,200+ pages, Razorpay credits); stopped work on it because students wouldn't pay enough to keep it going.
 \end{itemize}
 
 \vspace{1pt}
 \textbf{Freelance Web Engineering -- Client Platforms} \hfill \textit{2023 -- 2024}
 \begin{itemize}
-\item Engineered 3 client sites (\href{https://atm.promo/}{\underline{\textbf{ATM Promo}}}, \href{https://primefinancials.com/}{\underline{\textbf{Prime Financials}}}, \href{https://www.barter.tech/}{\underline{\textbf{Barter Tech}}}), achieving 95+ Core Web Vitals and improving load speeds by 40\%.
+\item Built commercial client websites for \href{https://atm.promo/}{\underline{\textbf{ATM Promo}}} and \href{https://www.barter.tech/}{\underline{\textbf{Barter Technologies (Singapore)}}}.
 \end{itemize}
 
 \section*{Education}

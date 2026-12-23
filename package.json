@@ -7,7 +7,7 @@
     "resume": "tsx scripts/generate-resume.ts",
     "build:resume": "tsx scripts/generate-resume.ts",
     "update-pdf-metadata": "node scripts/update-pdf-metadata.js",
-    "build": "npm run build:resume && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
