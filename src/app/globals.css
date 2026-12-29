@@ -142,3 +142,136 @@ body {
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* Light editorial middle. All token overrides are local to About–Certificates,
+   so the existing hero, preloader, contact form and footer remain untouched. */
+.middle-light {
+  --color-white: #101828;
+  --color-zinc-200: #202a37;
+  --color-zinc-300: #303b48;
+  --color-zinc-400: #495563;
+  --color-zinc-500: #586473;
+  --color-teal-300: #00666d;
+  --color-teal-400: #007b80;
+  --color-teal-500: #00858a;
+  --color-cyan-300: #066a77;
+  --color-cyan-400: #087f8b;
+  --color-cyan-500: #0c8391;
+  --color-cyan-600: #08717d;
+  --color-emerald-300: #216944;
+  --color-emerald-500: #33845b;
+  --color-emerald-600: #2c704e;
+  --glass-border: #aeb8be;
+  --glass-highlight: rgba(255, 255, 255, 0.8);
+  --middle-ink: #101828;
+  --middle-outline: #8aa5af;
+
+  position: relative;
+  isolation: isolate;
+  color: var(--middle-ink);
+  background-color: #f5f7f6;
+  /* A static monochrome paper grain, rather than animated gradient artwork. */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.73' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.middle-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+/* The outline lettering is real typography, not a raster background. */
+.middle-wordmark {
+  position: absolute;
+  z-index: -1;
+  top: 0.6rem;
+  right: -0.1em;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--middle-outline);
+  font-family: var(--font-syne), sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(6rem, 16vw, 16rem);
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+  opacity: 0.7;
+}
+
+.middle-wordmark--echo {
+  top: auto;
+  right: auto;
+  bottom: 0.15rem;
+  left: -0.58em;
+  font-size: clamp(6rem, 14vw, 13rem);
+  opacity: 0.4;
+}
+
+.middle-light .glass-card {
+  background: rgba(255, 255, 255, 0.83);
+  border-color: var(--glass-border);
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.035);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* The old glow still exists outside this theme; it is suppressed only here. */
+.middle-light .glass-card > .pointer-events-none {
+  display: none;
+}
+
+/* Override the existing dark site's hard-coded muted-text rule. */
+.middle-light .text-zinc-400 {
+  color: var(--color-zinc-400);
+}
+.middle-light .text-zinc-500 {
+  color: var(--color-zinc-500);
+}
+.middle-light :is(.text-slate-400, .text-gray-400) {
+  color: var(--color-zinc-400);
+}
+.middle-light :is(.text-slate-500, .text-gray-500) {
+  color: var(--color-zinc-500);
+}
+
+.middle-light .bg-\[\#0a0a12\] {
+  background-color: #fff;
+}
+
+/* Compact flat status pills retain the original status text and semantics. */
+.middle-light #projects span.bg-gradient-to-r {
+  background-image: none;
+  background-color: #eef1f2;
+  border-color: #c6d0d4;
+}
+.middle-light #projects span.bg-gradient-to-r.text-cyan-300 {
+  background-color: #e5f4f4;
+  border-color: #9bc9cd;
+}
+.middle-light #projects span.bg-gradient-to-r.text-emerald-300 {
+  background-color: #e9f4ed;
+  border-color: #b4d4c0;
+}
+.middle-light :is(a, button):focus-visible {
+  outline: 2px solid var(--color-teal-400);
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .middle-wordmark {
+    top: 0.8rem;
+    font-size: clamp(4.5rem, 20vw, 8rem);
+    -webkit-text-stroke-width: 0.65px;
+    opacity: 0.45;
+  }
+
+  .middle-wordmark--echo {
+    top: auto;
+    font-size: clamp(4.5rem, 18vw, 7rem);
+    opacity: 0.3;
+  }
+}
