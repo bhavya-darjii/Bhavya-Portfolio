@@ -26,8 +26,8 @@ export default function Home() {
         {/* Hero: pure black background */}
         <Hero loaded={loaded} />
 
-        {/* One continuous monogram background from About through Contact. */}
-        <div className="middle-monogram">
+        {/* Middle sections: teal background scoped here only */}
+        <div className="relative">
           <MiddleBackground />
           <About />
           <Experience />
