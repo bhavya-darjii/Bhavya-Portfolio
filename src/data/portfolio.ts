@@ -218,6 +218,23 @@ export const projects = [
     tags: ["Python", "FastAPI", "React 19", "Vite", "MediaPipe", "OpenCV", "WebSockets", "WASM", "Signal Processing", "Computer Vision"],
   },
   {
+    title: "SwasthyaDesk",
+    link: "https://github.com/bhavya-darjii/swasthya-voice-ai",
+    category: "Voice AI · Healthcare",
+    status: "Open Source",
+    accent: "teal",
+    tagline: "A multilingual AI phone receptionist for Indian clinics.",
+    description:
+      "Built for the Twilio Voice AI Hackathon, SwasthyaDesk helps small clinics handle appointment calls in English, Hindi, Marathi, and Gujarati. It uses real-time voice conversations and a database-backed scheduler to check availability, book appointments, and confirm bookings without relying on the AI to invent available slots.",
+    highlights: [
+      "Real-time phone conversations using Twilio ConversationRelay with mid-call language switching and caller interruptions",
+      "Gemini function calling for checking doctor availability, booking appointments, and cancellations",
+      "SQLite unique constraints prevent duplicate confirmed bookings, with individual booking confirmation codes",
+      "Deterministic emergency-phrase checks run before the model, with a browser simulator for testing without live calls",
+    ],
+    tags: ["Twilio", "FastAPI", "Google Gemini", "Python", "SQLite", "WebSockets"],
+  },
+  {
     title: "Freelance Client Work",
     link: "https://atm.promo/",
     category: "Client Engineering · 3 Projects",
