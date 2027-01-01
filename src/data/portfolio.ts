@@ -24,37 +24,6 @@ export const personal = {
 
 export const experience = [
   {
-    company: "Corode",
-    role: "Founder",
-    period: "Dec 2026 - Present",
-    type: "Self-employed",
-    highlights: [
-      "Building a mobile-first prospecting tool for solar installers: PIN code in, factories out.",
-      "Fetching mobile numbers is the priority, then landline, then email, using publicly listed contacts only with source evidence and duplicate checks.",
-      "Free to use for now while I build it with early installer feedback.",
-    ],
-  },
-  {
-    company: "Velaar",
-    role: "Founder",
-    period: "Feb 2026 - Present",
-    type: "Self-employed",
-    highlights: [
-      "Building an AI powered academic management platform for engineering colleges, end to end, from core workflows to the interface faculty and students use every day.",
-      "Syllabus-grounded RAG with Gemini and Supabase pgvector for lesson plans and exams, plus QR attendance and role-based portals.",
-    ],
-  },
-  {
-    company: "Handwrite",
-    role: "Founder",
-    period: "Nov 2025 - Sep 2026",
-    type: "Self-employed",
-    highlights: [
-      "Founded a micro-SaaS converting typed text into realistic handwritten PDFs. Reached 180+ users and generated 1,200+ PDFs.",
-      "Shut it down after learning that demand alone is not enough: a product needs repeat use, a clear buyer, and economics that work.",
-    ],
-  },
-  {
     company: "SunMac Solar (Ecomac Energy Pty Ltd)",
     role: "Founder's Office Intern",
     period: "Sep 2026 – Present",
@@ -192,12 +161,15 @@ export const projects = [
     accent: "amber",
     tagline: "PIN code in, factories out. Prospecting for solar installers, mobile numbers first.",
     description:
-      "Corode helps solar installers find factories in an area from their phone. Enter a PIN code and get the factories there, with mobile numbers fetched as the priority, then landline, then email. Prospecting starts with a place, not a spreadsheet. Free to use for now.",
+      "Solar installers lose hours hunting for factory contacts area by area, then still end up with stale lists, missing numbers and no clear place to start calling. Corode flips that workflow: PIN code in, factories out. Enter a PIN code and get the factories in that area from your phone, so prospecting starts with a place, not a spreadsheet. Fetching mobile numbers is the priority, then landline, then email, because a verified mobile number is what turns a listing into a real conversation. Every contact comes from publicly listed sources only, never invented or guessed, with source evidence kept for each record and duplicate checks so the same factory does not show up twice. Rerunning a PIN code keeps the same businesses instead of reshuffling the list, and only genuinely new factories get added. I am building it with early installer feedback, including the hard lesson that a list of factories is data, not leads, until someone shows interest. That honesty shapes the product: qualify first, call with context, and never oversell what the data proves. Free to use for now.",
     highlights: [
       "PIN code in, factories out: area-first prospecting built for how installers actually sell",
       "Mobile numbers first, then landline, then email, so the first call is one tap away",
-      "Publicly listed contacts only, never invented, with source evidence and duplicate checks",
-      "Free to use for now while I build it with early installer feedback",
+      "Publicly listed contacts only, never invented or guessed, with source evidence for every record",
+      "Duplicate checks across name, phone, email and address so one factory never appears twice",
+      "Rerunning a PIN code keeps the same list stable and only adds genuinely new factories",
+      "Built with early installer feedback: data is not leads until a factory shows interest",
+      "Free to use for now, with masking and paid limits intentionally disabled while it grows",
     ],
     tags: ["B2B", "Solar Tech", "Lead Discovery", "Mobile First", "PIN Code Search"],
   },
