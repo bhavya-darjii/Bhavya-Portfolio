@@ -24,6 +24,27 @@ export const personal = {
 
 export const experience = [
   {
+    company: "Velaar",
+    role: "Founder",
+    period: "Feb 2026 - Present",
+    type: "Self-employed",
+    highlights: [
+      "Building an AI powered academic management platform for engineering colleges, end to end, from core workflows to the interface faculty and students use every day.",
+      "Syllabus-grounded RAG with Gemini and Supabase pgvector for lesson plans and exams, plus QR attendance and role-based portals.",
+    ],
+  },
+  {
+    company: "Corode",
+    role: "Founder",
+    period: "Dec 2026 - Present",
+    type: "Self-employed",
+    highlights: [
+      "Building a mobile-first prospecting tool for solar installers: PIN code in, factories out.",
+      "Fetching mobile numbers is the priority, then landline, then email, using publicly listed contacts only with source evidence and duplicate checks.",
+      "Free to use for now while I build it with early installer feedback.",
+    ],
+  },
+  {
     company: "SunMac Solar (Ecomac Energy Pty Ltd)",
     role: "Founder's Office Intern",
     period: "Sep 2026 – Present",
