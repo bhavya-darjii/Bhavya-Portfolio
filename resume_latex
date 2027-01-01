@@ -45,15 +45,27 @@ Full-stack and AI engineer building production web, mobile, and AI systems. Foun
 \end{itemize}
 
 \vspace{1pt}
+
+\vspace{1pt}
+\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Developer Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
+\begin{itemize}
+\item Built cross-platform React Native apps: an offline-first restaurant POS processing 200+ daily orders and a real-time sales analytics dashboard for 15+ retail businesses.
+\end{itemize}
+
+\vspace{1pt}
+
+\vspace{1pt}
 \textbf{Optisoft Vision} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-optisoft-vision-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{React JS Software Developer \enspace$\mid$\enspace Jun 2024 -- Aug 2024}
 \begin{itemize}
 \item Engineered 12+ modular React/Vite components across EyeCloud, Lensoui, and HelpHub portals; integrated REST APIs with async state caching, and resolved 25+ cross-browser defects across agile sprint cycles.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Developer Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
+
+\vspace{1pt}
+\textbf{Ayika Foundation} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-ayika-offer-letter.pdf}{\footnotesize\textnormal{[\underline{Offer Letter}]}} \hfill \textit{IT Intern \enspace$\mid$\enspace Aug 2022 -- Aug 2023}
 \begin{itemize}
-\item Built cross-platform React Native apps: an offline-first restaurant POS processing 200+ daily orders and a real-time sales analytics dashboard for 15+ retail businesses.
+\item Administered digital infrastructure and content distribution workflows for environmental campaigns reaching 10,000+ active participants.
 \end{itemize}
 
 \vspace{1pt}
@@ -63,10 +75,6 @@ Full-stack and AI engineer building production web, mobile, and AI systems. Foun
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Ayika Foundation} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-ayika-offer-letter.pdf}{\footnotesize\textnormal{[\underline{Offer Letter}]}} \hfill \textit{IT Intern \enspace$\mid$\enspace Aug 2022 -- Aug 2023}
-\begin{itemize}
-\item Administered digital infrastructure and content distribution workflows for environmental campaigns reaching 10,000+ active participants.
-\end{itemize}
 
 \section*{Technical Projects}
 \vspace{0.5pt}
@@ -77,9 +85,11 @@ Full-stack and AI engineer building production web, mobile, and AI systems. Foun
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Hasslefree Drive -- On-Demand Driver Booking App} \hfill \href{https://www.hasslefreedrive.com/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Aug 2024 -- Oct 2026}
+
+\vspace{1pt}
+\textbf{Corode -- Factory Prospecting for Solar Installers (Founder)} \hfill \href{https://www.corode.tech/}{\underline{\textit{Live}}} \enspace$\mid$\enspace \textit{Dec 2026 -- Present}
 \begin{itemize}
-\item Dual-sided mobile app with live GPS tracking via Google Maps, dynamic tiered fare computation, and a REST API backend with JWT authentication and push notifications.
+\item PIN code in, factories out: mobile-first prospecting that fetches mobile numbers first, then landline and email, from publicly listed sources with dedupe and source evidence. Free to use for now.
 \end{itemize}
 
 \vspace{1pt}
@@ -89,16 +99,22 @@ Full-stack and AI engineer building production web, mobile, and AI systems. Foun
 \end{itemize}
 
 \vspace{1pt}
+
+\vspace{1pt}
 \textbf{Handwrite -- Handwritten PDF Generator (Founder)} \hfill \href{https://handwrite-omega.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Nov 2025 -- Sep 2026}
 \begin{itemize}
 \item Founded a micro-SaaS serving \textbf{180+ organic users} converting typed text into realistic handwritten PDFs (1,200+ PDFs rendered, Razorpay credit packs); shut down after evaluating server compute costs vs.\ student pricing tolerance.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Corode -- Factory Prospecting for Solar Installers (Founder)} \hfill \href{https://www.corode.tech/}{\underline{\textit{Live}}} \enspace$\mid$\enspace \textit{Dec 2026 -- Present}
+
+\vspace{1pt}
+\textbf{Hasslefree Drive -- On-Demand Driver Booking App} \hfill \href{https://www.hasslefreedrive.com/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Aug 2024 -- Oct 2026}
 \begin{itemize}
-\item PIN code in, factories out: mobile-first prospecting that fetches mobile numbers first, then landline and email, from publicly listed sources with dedupe and source evidence. Free to use for now.
+\item Dual-sided mobile app with live GPS tracking via Google Maps, dynamic tiered fare computation, and a REST API backend with JWT authentication and push notifications.
 \end{itemize}
+
+\vspace{1pt}
 
 \section*{Education}
 \vspace{0.5pt}
