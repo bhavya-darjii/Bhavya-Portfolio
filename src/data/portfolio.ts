@@ -192,12 +192,14 @@ export const projects = [
     accent: "amber",
     tagline: "PIN code in, factories out. Prospecting for solar installers, mobile numbers first.",
     description:
-      "Solar installers lose hours hunting factory contacts area by area, then still get stale lists and missing numbers. Corode flips that: PIN code in, factories out. Enter a PIN code and get factories in that area, mobile numbers first, then landline, then email. Contacts are publicly listed only, never invented, with source evidence and duplicate checks. Built with early installer feedback: a factory list is data, not leads, until someone shows interest. Free to use for now.",
+      "Solar installers lose hours hunting factory contacts area by area, then still get stale lists and missing numbers. Corode flips that: PIN code in, factories out. Enter a PIN code and get factories in that area, mobile numbers first, then landline, then email, so the team can start calling instead of searching. Every contact is publicly listed only, never invented or guessed, and carries source evidence so it can be checked before anyone picks up the phone. Duplicate checks keep one factory from appearing twice, and rerunning an area stays stable instead of reshuffling the list. Built with early installer feedback: a factory list is data, not leads, until someone shows interest. Free to use for now while that feedback shapes what gets built next.",
     highlights: [
       "PIN code in, factories out: area-first prospecting for solar installers",
       "Mobile numbers first, then landline, then email, so calling starts fast",
       "Publicly listed contacts only, never invented, with source evidence",
-      "Duplicate checks so one factory never appears twice, free to use for now",
+      "Duplicate checks so one factory never appears twice in a list",
+      "Stable reruns: the same area returns the same factories, not a reshuffle",
+      "Built with early installer feedback, free to use for now",
     ],
     tags: ["B2B", "Solar Tech", "Lead Discovery", "Mobile First", "PIN Code Search"],
   },
