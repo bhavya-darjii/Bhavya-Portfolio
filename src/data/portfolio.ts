@@ -1,18 +1,18 @@
 export const personal = {
   name: "Bhavya Darji",
-  title: "B.Tech AI & Data Science '28 · Full-Stack & AI Engineer · Building Velaar",
+  title: "Founder at Velaar and Corode · Full-Stack & AI Engineer · B.Tech AI & Data Science '28",
   tagline: "Crafting digital experiences that feel effortless.",
   email: "bhavyadarji462@gmail.com",
   phone: "+91 8433791241",
   location: "Mumbai, India",
   profileImage: "/bhavya.png",
-  heroSubtitle: "Full-Stack & AI Engineer",
+  heroSubtitle: "Founder at Velaar and Corode",
   origin: "Mumbai, India",
   workingWith: "Working with India & beyond",
   techStack: "B.Tech AI & Data Science '28",
-  animations: "Full-Stack & AI Engineer · Building Velaar",
+  animations: "Founder at Velaar and Corode · Full-Stack & AI Engineer",
   summary:
-    "I'm a full-stack and AI engineer building production-ready web, mobile, and AI-powered products. I've shipped a RAG-based edtech platform for engineering colleges, an AI lead generation system for a solar company in Australia, and cross-platform mobile apps used in restaurants and healthcare. Currently building Velaar full-time.",
+    "I'm a full-stack and AI engineer building production-ready web, mobile, and AI-powered products. I founded Velaar, a RAG-based edtech platform for engineering colleges, and Corode, a mobile-first prospecting tool for solar installers: PIN code in, factories out, with mobile numbers first. Before that I built Handwrite, which reached 180+ users and 1,200+ PDFs before I shut it down.",
   profileSummary:
     "Whether shipping solo as a founder or collaborating in agile teams, I approach every build the same way: understand the real problem first, then pick the right tools. Proficient in React, React Native, Next.js, TypeScript, Python, Node.js, and Supabase, with hands-on experience building RAG pipelines, AI integrations, payment gateways, real-time GPS tracking, and multi-tenant role-based architectures. I've worked across the full delivery cycle, from system design and user interviews through to deployment, structured Git workflows, and cross-device testing.",
   social: {
@@ -23,6 +23,27 @@ export const personal = {
 };
 
 export const experience = [
+  {
+    company: "Velaar",
+    role: "Founder",
+    period: "Feb 2026 - Present",
+    type: "Self-employed",
+    highlights: [
+      "Building an AI powered academic management platform for engineering colleges, end to end, from core workflows to the interface faculty and students use every day.",
+      "Syllabus-grounded RAG with Gemini and Supabase pgvector for lesson plans and exams, plus QR attendance and role-based portals.",
+    ],
+  },
+  {
+    company: "Corode",
+    role: "Founder",
+    period: "Dec 2026 - Present",
+    type: "Self-employed",
+    highlights: [
+      "Building a mobile-first prospecting tool for solar installers: PIN code in, factories out.",
+      "Fetching mobile numbers is the priority, then landline, then email, using publicly listed contacts only with source evidence and duplicate checks.",
+      "Free to use for now while I build it with early installer feedback.",
+    ],
+  },
   {
     company: "SunMac Solar (Ecomac Energy Pty Ltd)",
     role: "Founder's Office Intern",
@@ -35,6 +56,16 @@ export const experience = [
       "Direct operational software systems and business execution in the Founder's Office for an Australian B2B solar energy provider.",
       "Architected an AI-powered B2B Lead Intelligence platform orchestrating business discovery via ABN Lookup, rooftop solar detection via Google Maps satellite imagery, and pgvector semantic search.",
       "Spearheaded the redesign and deployment of the official SunMac Solar corporate website with Next.js, optimizing load performance by 45%, mobile responsiveness, and SEO.",
+    ],
+  },
+  {
+    company: "Handwrite",
+    role: "Founder",
+    period: "Nov 2025 - Sep 2026",
+    type: "Self-employed",
+    highlights: [
+      "Founded a micro-SaaS converting typed text into realistic handwritten PDFs. Reached 180+ users and generated 1,200+ PDFs.",
+      "Shut it down after learning that demand alone is not enough: a product needs repeat use, a clear buyer, and economics that work.",
     ],
   },
   {
@@ -154,6 +185,25 @@ export const projects = [
     tags: ["React 19", "Google Gemini", "RAG Pipeline", "Supabase", "Express", "pgvector"],
   },
   {
+    title: "Corode",
+    link: "https://www.corode.tech/",
+    category: "AI · B2B · Solar Tech · Founder Venture",
+    status: "Live · Free to Use",
+    accent: "amber",
+    tagline: "PIN code in, factories out. Prospecting for solar installers, mobile numbers first.",
+    description:
+      "Solar installers lose hours hunting factory contacts area by area, then still get stale lists and missing numbers. Corode flips that: PIN code in, factories out. Enter a PIN code and get factories in that area, mobile numbers first, then landline, then email, so the team can start calling instead of searching. Every contact is publicly listed only, never invented or guessed, and carries source evidence so it can be checked before anyone picks up the phone. Duplicate checks keep one factory from appearing twice, and rerunning an area stays stable instead of reshuffling the list. Built with early installer feedback: a factory list is data, not leads, until someone shows interest. Free to use for now while that feedback shapes what gets built next. The goal is simple: less time searching, more time talking to real factories. Every result is built to be checked, called, and acted on the same day.",
+    highlights: [
+      "PIN code in, factories out: area-first prospecting for solar installers",
+      "Mobile numbers first, then landline, then email, so calling starts fast",
+      "Publicly listed contacts only, never invented, with source evidence",
+      "Duplicate checks so one factory never appears twice in a list",
+      "Stable reruns: the same area returns the same factories, not a reshuffle",
+      "Built with early installer feedback, free to use for now",
+    ],
+    tags: ["B2B", "Solar Tech", "Lead Discovery", "Mobile First", "PIN Code Search"],
+  },
+  {
     title: "Handwrite",
     link: "https://handwrite-omega.vercel.app/",
     category: "Past Venture · Founder Journey",
@@ -162,7 +212,7 @@ export const projects = [
     isPastVenture: true,
     tagline: "A micro-SaaS that converted typed text into realistic-looking handwritten PDFs.",
     description:
-      "Built to solve a common problem in Indian engineering colleges: mandatory handwritten assignments. Students would type their text and the app would generate a PDF that looked genuinely handwritten. It grew to 180+ users and generated 1,200+ pages before I shut it down after running the numbers on server costs vs. what students were willing to pay.",
+      "Built to solve a common problem in Indian engineering colleges: mandatory handwritten assignments. Students would type their text and the app would generate a PDF that looked genuinely handwritten. It grew to 180+ users and generated 1,200+ PDFs before I shut it down after running the numbers on server costs vs. what students were willing to pay.",
     founderReflection: {
       whatWorked:
         "It spread entirely through word-of-mouth across Mumbai engineering colleges with zero ad spend. Students appreciated the realistic ink jitter and natural line spacing. Razorpay prepaid credit packs made the payment flow smooth and low-friction.",
@@ -173,7 +223,7 @@ export const projects = [
     },
     highlights: [
       "180+ users acquired entirely through college word-of-mouth with zero ad spend",
-      "1,200+ print-ready assignment pages generated with custom margins and ruled paper styles",
+      "1,200+ print-ready assignment PDFs generated with custom margins and ruled paper styles",
       "Razorpay payment gateway integration with prepaid credit packs",
       "Custom HTML5 Canvas rendering engine with natural stroke variation, ink jitter, and paper textures",
     ],
@@ -373,11 +423,11 @@ export const softSkills = [
 
 export const leadershipExperience = [
   {
-    title: "Founder & Product Lead",
-    organization: "Velaar & Handwrite",
-    period: "2024 – Present",
+    title: "Founder",
+    organization: "Velaar, Corode and Handwrite",
+    period: "Nov 2025 - Present",
     description:
-      "End-to-end founder ownership: conducted user interviews with 50+ students and educators, translated real-world friction into system architectures, and launched products from scratch.",
+      "Founder of Velaar (Feb 2026 - Present) and Corode (Dec 2026 - Present). Before that, founded Handwrite (Nov 2025 - Sep 2026), which reached 180+ users and 1,200+ PDFs before I shut it down. End-to-end founder ownership: conducted user interviews with 50+ students and educators, translated real-world friction into system architectures, and launched products from scratch.",
     tag: "Entrepreneurship",
   },
   {

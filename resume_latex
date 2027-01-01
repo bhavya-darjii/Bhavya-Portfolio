@@ -29,7 +29,7 @@ Mumbai, India \enspace $\mid$ \enspace +91-8433791241 \enspace $\mid$ \enspace \
 \vspace{-6pt}
 \section*{Profile Summary}
 \vspace{0.5pt}
-Full-stack and AI engineer specializing in production web, mobile, and AI systems. Hands-on experience architecting RAG pipelines with Supabase pgvector, integrating LLM APIs, and engineering cross-platform mobile applications in React Native and Flutter. Founder of Velaar (AI EdTech copilot) and creator of Handwrite (180+ organic users).
+Full-stack and AI engineer building production web, mobile, and AI systems. Founder of Velaar (AI EdTech, Feb 2026 -- Present) and Corode (PIN-code factory prospecting for solar installers, Dec 2026 -- Present). RAG pipelines with Supabase pgvector, LLM APIs, React Native, Flutter. Previously Handwrite (Nov 2025 -- Sep 2026): 180+ users, 1,200+ PDFs, shut down on unit economics.
 
 \section*{Technical Skills}
 \vspace{0.5pt}
@@ -45,15 +45,27 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \end{itemize}
 
 \vspace{1pt}
+
+\vspace{1pt}
+\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Developer Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
+\begin{itemize}
+\item Built cross-platform React Native apps: an offline-first restaurant POS processing 200+ daily orders and a real-time sales analytics dashboard for 15+ retail businesses.
+\end{itemize}
+
+\vspace{1pt}
+
+\vspace{1pt}
 \textbf{Optisoft Vision} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-optisoft-vision-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{React JS Software Developer \enspace$\mid$\enspace Jun 2024 -- Aug 2024}
 \begin{itemize}
 \item Engineered 12+ modular React/Vite components across EyeCloud, Lensoui, and HelpHub portals; integrated REST APIs with async state caching, and resolved 25+ cross-browser defects across agile sprint cycles.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Vinayak Soft Solutions} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-vinayak-soft-solutions-recommendation-letter.pdf}{\footnotesize\textnormal{[\underline{Recommendation Letter}]}} \hfill \textit{App Developer Intern \enspace$\mid$\enspace Nov 2024 -- Mar 2025}
+
+\vspace{1pt}
+\textbf{Ayika Foundation} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-ayika-offer-letter.pdf}{\footnotesize\textnormal{[\underline{Offer Letter}]}} \hfill \textit{IT Intern \enspace$\mid$\enspace Aug 2022 -- Aug 2023}
 \begin{itemize}
-\item Built cross-platform React Native apps: an offline-first restaurant POS processing 200+ daily orders and a real-time sales analytics dashboard for 15+ retail businesses.
+\item Administered digital infrastructure and content distribution workflows for environmental campaigns reaching 10,000+ active participants.
 \end{itemize}
 
 \vspace{1pt}
@@ -63,23 +75,21 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Ayika Foundation} \enspace \href{https://bhavya-darji.vercel.app/letters/bhavya-ayika-offer-letter.pdf}{\footnotesize\textnormal{[\underline{Offer Letter}]}} \hfill \textit{IT Intern \enspace$\mid$\enspace Aug 2022 -- Aug 2023}
-\begin{itemize}
-\item Administered digital infrastructure and content distribution workflows for environmental campaigns reaching 10,000+ active participants.
-\end{itemize}
 
 \section*{Technical Projects}
 \vspace{0.5pt}
 
-\textbf{Velaar -- AI Educational Platform} \hfill \href{https://velaar.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Jan 2025 -- Present}
+\textbf{Velaar -- AI Educational Platform (Founder)} \hfill \href{https://velaar.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Feb 2026 -- Present}
 \begin{itemize}
 \item Implemented an AI teaching assistant using the Gemini API and Supabase pgvector RAG to generate syllabus-grounded lesson plans and assessments with streaming responses under 1.8s; QR attendance system validating 100+ students in under 30 seconds with role-based JWT auth.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Hasslefree Drive -- On-Demand Driver Booking App} \hfill \href{https://www.hasslefreedrive.com/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Aug 2024 -- Oct 2026}
+
+\vspace{1pt}
+\textbf{Corode -- Factory Prospecting for Solar Installers (Founder)} \hfill \href{https://www.corode.tech/}{\underline{\textit{Live}}} \enspace$\mid$\enspace \textit{Dec 2026 -- Present}
 \begin{itemize}
-\item Dual-sided mobile app with live GPS tracking via Google Maps, dynamic tiered fare computation, and a REST API backend with JWT authentication and push notifications.
+\item PIN code in, factories out: mobile-first prospecting that fetches mobile numbers first, then landline and email, from publicly listed sources with dedupe and source evidence. Free to use for now.
 \end{itemize}
 
 \vspace{1pt}
@@ -89,16 +99,22 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Handwrite -- Handwritten PDF Generator} \hfill \href{https://handwrite-omega.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Nov 2025 -- Sep 2026}
+
+\vspace{1pt}
+\textbf{Handwrite -- Handwritten PDF Generator (Founder)} \hfill \href{https://handwrite-omega.vercel.app/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Nov 2025 -- Sep 2026}
 \begin{itemize}
-\item Founded a micro-SaaS serving \textbf{180+ organic users} converting typed text into realistic handwritten PDFs (1,200+ pages rendered, Razorpay credit packs); shut down after evaluating server compute costs vs.\ student pricing tolerance.
+\item Founded a micro-SaaS serving \textbf{180+ organic users} converting typed text into realistic handwritten PDFs (1,200+ PDFs rendered, Razorpay credit packs); shut down after evaluating server compute costs vs.\ student pricing tolerance.
 \end{itemize}
 
 \vspace{1pt}
-\textbf{Freelance Web Engineering -- Client Platforms} \hfill \textit{2023 -- 2024}
+
+\vspace{1pt}
+\textbf{Hasslefree Drive -- On-Demand Driver Booking App} \hfill \href{https://www.hasslefreedrive.com/}{\underline{\textit{Live Demo}}} \enspace$\mid$\enspace \textit{Aug 2024 -- Oct 2026}
 \begin{itemize}
-\item Engineered 3 client sites (\href{https://atm.promo/}{\underline{\textbf{ATM Promo}}}, \href{https://primefinancials.com/}{\underline{\textbf{Prime Financials}}}, \href{https://www.barter.tech/}{\underline{\textbf{Barter Tech}}}), achieving 95+ Core Web Vitals and improving load speeds by 40\%.
+\item Dual-sided mobile app with live GPS tracking via Google Maps, dynamic tiered fare computation, and a REST API backend with JWT authentication and push notifications.
 \end{itemize}
+
+\vspace{1pt}
 
 \section*{Education}
 \vspace{0.5pt}
@@ -111,5 +127,5 @@ Full-stack and AI engineer specializing in production web, mobile, and AI system
 \section*{Certifications \& Leadership}
 \vspace{0.5pt}
 \textbf{Certifications:} Claude AI Fluency, Claude AI Fluency for Students, Claude for Small Businesses, AI \& ML Specialization, AI Agents Workshop, KJSIT Campus Hackathon, Claude Vertex AI\\
-\textbf{Leadership \& Beyond:} Founder at Velaar \& Handwrite; Peer mentor in React Native \& Git; Languages: English, Hindi, Gujarati, Marathi
+\textbf{Leadership \& Beyond:} Founder, Velaar and Corode; Handwrite founder, shut down Sep 2026; peer mentor (React Native, Git); English, Hindi, Gujarati, Marathi
 \end{document}
