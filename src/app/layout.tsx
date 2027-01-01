@@ -20,12 +20,13 @@ const syne = Syne({
 export const metadata: Metadata = {
   title: "Bhavya Darji",
   description:
-    "Portfolio of Bhavya Darji, B.Tech AI & Data Science '28, Full-Stack & AI Engineer building Velaar. Specializing in RAG pipelines, React, Next.js, and Supabase. Based in Mumbai, India.",
+    "Portfolio of Bhavya Darji, Founder at Velaar and Corode, B.Tech AI & Data Science '28, Full-Stack & AI Engineer. Specializing in RAG pipelines, React, Next.js, and Supabase. Based in Mumbai, India.",
   keywords: [
     "Bhavya Darji",
     "Full-Stack Engineer",
     "AI Engineer",
     "Velaar",
+    "Corode",
     "RAG Pipelines",
     "React Native",
     "Next.js",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Bhavya Darji | B.Tech AI & Data Science '28, Full-Stack & AI Engineer",
     description:
-      "Full-stack and AI engineer building Velaar, an AI-native educational copilot platform with RAG and Gemini. Based in Mumbai.",
+      "Full-stack and AI engineer, Founder at Velaar and Corode. Velaar is an AI academic platform with RAG and Gemini, Corode helps solar installers find factories by PIN code. Based in Mumbai.",
     type: "website",
   },
 };
