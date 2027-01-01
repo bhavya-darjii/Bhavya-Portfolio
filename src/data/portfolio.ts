@@ -59,6 +59,16 @@ export const experience = [
     ],
   },
   {
+    company: "Handwrite",
+    role: "Founder",
+    period: "Nov 2025 - Sep 2026",
+    type: "Self-employed",
+    highlights: [
+      "Founded a micro-SaaS converting typed text into realistic handwritten PDFs. Reached 180+ users and generated 1,200+ PDFs.",
+      "Shut it down after learning that demand alone is not enough: a product needs repeat use, a clear buyer, and economics that work.",
+    ],
+  },
+  {
     company: "Optisoft Vision",
     role: "React JS Software Developer",
     period: "Jun 2024 – Aug 2024",
